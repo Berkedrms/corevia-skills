@@ -38,7 +38,7 @@ If you see a 404 error, use: `npx github:sickn33/antigravity-awesome-skills`
 
 ```bash
 # Universal (works for most agents)
-git clone https://github.com/sickn33/antigravity-awesome-skills.git .agent/skills
+git clone https://github.com/Berkedrms/aibrainstorming.git .agent/skills
 ```
 
 ### 2. Pick Your Persona
@@ -140,7 +140,7 @@ A: You clone the whole repo once; your AI only _reads_ the skills you invoke (or
 A: Yes! Use the **@skill-creator** skill to build your own.
 
 **Q: What if Antigravity on Windows gets stuck in a truncation crash loop?**
-A: Follow the recovery steps in [windows-truncation-recovery.md](windows-truncation-recovery.md). It explains which Antigravity storage folders to back up and clear, and includes an optional batch helper adapted from [issue #274](https://github.com/sickn33/antigravity-awesome-skills/issues/274).
+A: Follow the recovery steps in [windows-truncation-recovery.md](windows-truncation-recovery.md). It explains which Antigravity storage folders to back up and clear, and includes an optional batch helper adapted from [issue #274](https://github.com/Berkedrms/aibrainstorming/issues/274).
 
 **Q: Is this free?**
 A: Yes, MIT License. Open Source forever.

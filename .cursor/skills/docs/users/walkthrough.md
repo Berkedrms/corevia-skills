@@ -157,7 +157,7 @@ Claude Code, Gemini CLI, Codex CLI, Antigravity IDE, GitHub Copilot, Cursor, Ope
 
 ## GitHub Topics (Azione Manuale)
 
-Vai su https://github.com/sickn33/antigravity-awesome-skills e aggiungi questi topics:
+Vai su https://github.com/Berkedrms/aibrainstorming e aggiungi questi topics:
 
 ```text
 claude-code, gemini-cli, codex-cli, antigravity, cursor, github-copilot, opencode,

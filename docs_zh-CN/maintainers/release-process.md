@@ -121,7 +121,7 @@ npm publish
 
 ### 3. 创建GitHub Release：
 
-- 访问 [GitHub Releases页面](https://github.com/sickn33/antigravity-awesome-skills/releases)
+- 访问 [GitHub Releases页面](https://github.com/Berkedrms/aibrainstorming/releases)
 - 点击"Create a new release"
 - 选择刚推送的标签
 - 粘贴变更日志内容

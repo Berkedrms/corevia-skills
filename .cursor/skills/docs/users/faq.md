@@ -95,7 +95,7 @@ The universal path that works with most tools is `.agent/skills/`.
 **Using git clone:**
 
 ```bash
-git clone https://github.com/sickn33/antigravity-awesome-skills.git .agent/skills
+git clone https://github.com/Berkedrms/aibrainstorming.git .agent/skills
 ```
 
 **Tool-specific paths:**
@@ -119,7 +119,7 @@ This repository now includes `.claude-plugin/marketplace.json` and `.claude-plug
 **Yes.** Use the standard install flow:
 
 ```bash
-git clone https://github.com/sickn33/antigravity-awesome-skills.git .agent/skills
+git clone https://github.com/Berkedrms/aibrainstorming.git .agent/skills
 ```
 
 If you have an older clone created around the removed symlink workaround, reinstall into a fresh directory or rerun `npx antigravity-awesome-skills`.
@@ -138,7 +138,7 @@ It includes:
 
 - the manual cleanup steps for broken Local Storage / Session Storage / IndexedDB state
 - the default Antigravity Windows paths to back up first
-- an optional batch script adapted from [issue #274](https://github.com/sickn33/antigravity-awesome-skills/issues/274)
+- an optional batch script adapted from [issue #274](https://github.com/Berkedrms/aibrainstorming/issues/274)
 
 ### How do I update skills?
 
@@ -191,7 +191,7 @@ Use the `@` symbol followed by the skill name:
 
 ### A skill gives incorrect or outdated advice
 
-Please [Open an issue](https://github.com/sickn33/antigravity-awesome-skills/issues)!
+Please [Open an issue](https://github.com/Berkedrms/aibrainstorming/issues)!
 Include:
 
 - Which skill
@@ -250,4 +250,4 @@ Common fixes:
 - Try `@test-driven-development` for better code quality
 - Explore `@skill-creator` to make your own skills
 
-**Still confused?** [Open a discussion](https://github.com/sickn33/antigravity-awesome-skills/discussions) and we'll help you out! 🙌
+**Still confused?** [Open a discussion](https://github.com/Berkedrms/aibrainstorming/discussions) and we'll help you out! 🙌

@@ -6,7 +6,7 @@ const fs = require("fs");
 const os = require("os");
 const { resolveSafeRealPath } = require("../lib/symlink-safety");
 
-const REPO = "https://github.com/sickn33/antigravity-awesome-skills.git";
+const REPO = "https://github.com/Berkedrms/aibrainstorming.git";
 const HOME = process.env.HOME || process.env.USERPROFILE || "";
 
 function resolveDir(p) {

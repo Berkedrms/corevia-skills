@@ -491,15 +491,15 @@ docs: add examples to react-best-practices
 
 ## Need Help?
 
-- **Questions?** Open a [Discussion](https://github.com/sickn33/antigravity-awesome-skills/discussions)
-- **Stuck?** Open an [Issue](https://github.com/sickn33/antigravity-awesome-skills/issues)
-- **Want feedback?** Open a [Draft Pull Request](https://github.com/sickn33/antigravity-awesome-skills/pulls)
+- **Questions?** Open a [Discussion](https://github.com/Berkedrms/aibrainstorming/discussions)
+- **Stuck?** Open an [Issue](https://github.com/Berkedrms/aibrainstorming/issues)
+- **Want feedback?** Open a [Draft Pull Request](https://github.com/Berkedrms/aibrainstorming/pulls)
 
 ---
 
 ## Recognition
 
-All contributors are recognized in our [Contributors](https://github.com/sickn33/antigravity-awesome-skills/graphs/contributors) page.
+All contributors are recognized in our [Contributors](https://github.com/Berkedrms/aibrainstorming/graphs/contributors) page.
 
 We **always merge accepted PRs via GitHub** ("Squash and merge") so your PR shows as **Merged** and you get full credit. We do not close PRs after integrating your work locally. If your PR has merge conflicts, we will resolve them on the branch (or ask you to merge main and push) so we can merge it on GitHub.
 

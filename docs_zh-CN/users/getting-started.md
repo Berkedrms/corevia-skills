@@ -38,7 +38,7 @@ npx antigravity-awesome-skills
 
 ```bash
 # 通用（适用于大多数代理）
-git clone https://github.com/sickn33/antigravity-awesome-skills.git .agent/skills
+git clone https://github.com/Berkedrms/aibrainstorming.git .agent/skills
 ```
 
 ### 2. 选择您的角色
@@ -176,12 +176,12 @@ git clone https://github.com/sickn33/antigravity-awesome-skills.git .agent/skill
 - 📖 [完整使用指南](usage.md) - 详细说明和示例
 - 📋 [常见问题](faq.md) - 答疑解惑
 - 🎯 [技能包指南](bundles.md) - 按角色组织
-- 👥 [社区讨论](https://github.com/sickn33/antigravity-awesome-skills/discussions) - 与其他用户交流
+- 👥 [社区讨论](https://github.com/Berkedrms/aibrainstorming/discussions) - 与其他用户交流
 
 ### 技术支持
 
-- 🐛 [报告问题](https://github.com/sickn33/antigravity-awesome-skills/issues) - 发现bug请报告
-- 💡 [功能建议](https://github.com/sickn33/antigravity-awesome-skills/issues/new?template=feature_request.md) - 建议新功能
+- 🐛 [报告问题](https://github.com/Berkedrms/aibrainstorming/issues) - 发现bug请报告
+- 💡 [功能建议](https://github.com/Berkedrms/aibrainstorming/issues/new?template=feature_request.md) - 建议新功能
 - 🤝 [贡献技能](../CONTRIBUTING.md) - 帮助改进项目
 
 ---

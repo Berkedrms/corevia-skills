@@ -17,7 +17,7 @@ function App(): React.ReactElement {
 
               <nav className="flex items-center space-x-6 text-sm font-medium">
                 <a
-                  href="https://github.com/sickn33/antigravity-awesome-skills"
+                  href="https://github.com/Berkedrms/aibrainstorming"
                   target="_blank"
                   rel="noreferrer"
                   className="flex items-center text-slate-600 transition-colors hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-50"

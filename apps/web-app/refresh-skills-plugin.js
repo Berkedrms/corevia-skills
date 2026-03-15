@@ -12,10 +12,10 @@ const require = createRequire(import.meta.url);
 const { resolveSafeRealPath } = require('../../tools/lib/symlink-safety');
 const ROOT_DIR = path.resolve(__dirname, '..', '..');
 
-const UPSTREAM_REPO = 'https://github.com/sickn33/antigravity-awesome-skills.git';
+const UPSTREAM_REPO = 'https://github.com/Berkedrms/aibrainstorming.git';
 const UPSTREAM_NAME = 'upstream';
-const REPO_TAR_URL = 'https://github.com/sickn33/antigravity-awesome-skills/archive/refs/heads/main.tar.gz';
-const REPO_ZIP_URL = 'https://github.com/sickn33/antigravity-awesome-skills/archive/refs/heads/main.zip';
+const REPO_TAR_URL = 'https://github.com/Berkedrms/aibrainstorming/archive/refs/heads/main.tar.gz';
+const REPO_ZIP_URL = 'https://github.com/Berkedrms/aibrainstorming/archive/refs/heads/main.zip';
 const COMMITS_API_URL = 'https://api.github.com/repos/sickn33/antigravity-awesome-skills/commits/main';
 const SHA_FILE = path.join(__dirname, '.last-sync-sha');
 

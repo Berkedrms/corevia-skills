@@ -466,7 +466,7 @@ A: 部分步骤可以并行，但需确保依赖关系。
 - 📋 [技能包](bundles.md) - 按角色选择技能
 - 📖 [使用指南](usage.md) - 详细使用说明
 - ❓ [常见问题](faq.md) - 答疑解惑
-- 🤝 [社区讨论](https://github.com/sickn33/antigravity-awesome-skills/discussions) - 经验分享
+- 🤝 [社区讨论](https://github.com/Berkedrms/aibrainstorming/discussions) - 经验分享
 
 ---
 

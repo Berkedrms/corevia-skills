@@ -136,7 +136,7 @@ If a PR was integrated via local squash and then **closed** (so it shows "Closed
 7.  **Switch back to `main`:**  
     `git checkout main`
 
-We used this flow for PRs [#220](https://github.com/sickn33/antigravity-awesome-skills/pull/220), [#224](https://github.com/sickn33/antigravity-awesome-skills/pull/224), and [#225](https://github.com/sickn33/antigravity-awesome-skills/pull/225) after they had been integrated locally and closed.
+We used this flow for PRs [#220](https://github.com/Berkedrms/aibrainstorming/pull/220), [#224](https://github.com/Berkedrms/aibrainstorming/pull/224), and [#225](https://github.com/Berkedrms/aibrainstorming/pull/225) after they had been integrated locally and closed.
 
 **Right after merging:**
 
@@ -206,7 +206,7 @@ Locations to check:
 
 ### E. Badges & Links
 
-- **Antigravity Badge**: Must point to `https://github.com/sickn33/antigravity-awesome-skills`, NOT `anthropics/antigravity`.
+- **Antigravity Badge**: Must point to `https://github.com/Berkedrms/aibrainstorming`, NOT `anthropics/antigravity`.
 - **License**: Ensure the link points to `LICENSE` file.
 
 ### F. Workflows Consistency (NEW in V5)

@@ -274,8 +274,8 @@ skills/
 **资源链接：**
 - 📋 [技能结构详细说明](skill-anatomy.md)
 - 🎯 [质量标准](quality-bar.md)
-- 🤝 [社区讨论](https://github.com/sickn33/antigravity-awesome-skills/discussions)
-- 🐛 [问题报告](https://github.com/sickn33/antigravity-awesome-skills/issues)
+- 🤝 [社区讨论](https://github.com/Berkedrms/aibrainstorming/discussions)
+- 🐛 [问题报告](https://github.com/Berkedrms/aibrainstorming/issues)
 
 **联系方式：**
 - 📧 skills@antigravity-skills.org
