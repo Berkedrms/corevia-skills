@@ -1,9 +1,28 @@
+<!-- berkedrms:start -->
+# AI Brainstorming
+
+**A large, searchable library of skills for AI coding assistants.**
+
+AI kodlama asistanları için yetenek kütüphanem.
+
+| | |
+|---|---|
+| **Maintained here by** | [Berke Durmuş](https://github.com/Berkedrms), Full Stack Developer |
+| **What I use it for** | Finding a working playbook when I start on something new. |
+| **Built on** | [Antigravity Awesome Skills](https://github.com/sickn33/agentic-awesome-skills) by sickn33 and contributors |
+| **License** | MIT, see [LICENSE](LICENSE) |
+
+The original project's documentation follows.
+
+---
+<!-- berkedrms:end -->
+
 <!-- registry-sync: version=7.9.1; skills=1259; stars=24420; updated_at=2026-03-15T08:55:33+00:00 -->
 # 🌌 Antigravity Awesome Skills: 1,259+ Agentic Skills for Claude Code, Gemini CLI, Cursor, Copilot & More
 
 > **The Ultimate Collection of 1,259+ Universal Agentic Skills for AI Coding Assistants — Claude Code, Gemini CLI, Codex CLI, Antigravity IDE, GitHub Copilot, Cursor, OpenCode, AdaL**
 
-[![GitHub stars](https://img.shields.io/badge/⭐%2024%2C000%2B%20Stars-gold?style=for-the-badge)](https://github.com/Berkedrms/aibrainstorming/stargazers)
+[![GitHub stars](https://img.shields.io/badge/⭐%2024%2C000%2B%20Stars-gold?style=for-the-badge)](https://github.com/sickn33/agentic-awesome-skills/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Anthropic-purple)](https://claude.ai)
 [![Gemini CLI](https://img.shields.io/badge/Gemini%20CLI-Google-blue)](https://github.com/google-gemini/gemini-cli)
