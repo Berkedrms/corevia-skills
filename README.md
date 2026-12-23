@@ -1,5 +1,5 @@
 <!-- berkedrms:start -->
-# AI Brainstorming
+# Corevia Skills
 
 **A large, searchable library of skills for AI coding assistants.**
 
